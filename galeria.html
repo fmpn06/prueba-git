@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fotos del Hotel Brisa del Sur">
+    <title>Hotel Brisa del Sur - Galería</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <img src="img/logo.png" alt="Logo del Hotel Brisa del Sur" width="100">
+        <h1>Hotel Brisa del Sur</h1>
+        <p>Tu hotel a 5 minutos de la playa</p>
+    </header>
+
+    <nav aria-label="Navegación principal">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="habitaciones.html">Habitaciones</a></li>
+            <li><a href="galeria.html" class="activo">Galería</a></li>
+            <li><a href="contacto.html">Reservas y contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="galeria">
+            <h2>Galería de fotos</h2>
+            <p>Echa un vistazo a nuestras instalaciones. Pincha en una foto para verla más grande.</p>
+
+            <div class="fotos">
+                <figure>
+                    <img src="img/recepcion.jpg" alt="Vestíbulo y recepción del hotel">
+                    <figcaption>Recepción</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/piscina.jpg" alt="Patio del hotel con fuente y naranjos">
+                    <figcaption>Patio con fuente y naranjos</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/restaurante.jpg" alt="Terraza del restaurante con las mesas preparadas">
+                    <figcaption>Terraza del restaurante</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/terraza.jpg" alt="Atardecer sobre el río Guadalete">
+                    <figcaption>Vistas desde la terraza</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/habitacion-doble.jpg" alt="Habitación doble">
+                    <figcaption>Habitación doble</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/playa.jpg" alt="Paseo marítimo y playa de Valdelagrana">
+                    <figcaption>Playa de Valdelagrana (a 5 min andando)</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <!-- Ventana para ver la foto en grande (se abre con JavaScript) -->
+    <div id="visor">
+        <span id="cerrar">X</span>
+        <img id="fotoGrande" src="" alt="Foto ampliada">
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Hotel Brisa del Sur - Paseo de la Brisa, 12, El Puerto de Santa María (Cádiz)</p>
+        <p>Teléfono: 956 000 000 | Email: info@hotelbrisadelsur.es</p>
+        <p><small>Proyecto de Lenguajes de Marcas - 1º ASIR</small></p>
+    </footer>
+
+</body>
+</html>

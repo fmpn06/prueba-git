@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reservas y contacto del Hotel Brisa del Sur">
+    <title>Hotel Brisa del Sur - Reservas y contacto</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <img src="img/logo.png" alt="Logo del Hotel Brisa del Sur" width="100">
+        <h1>Hotel Brisa del Sur</h1>
+        <p>Tu hotel a 5 minutos de la playa</p>
+    </header>
+
+    <nav aria-label="Navegación principal">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="habitaciones.html">Habitaciones</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="contacto.html" class="activo">Reservas y contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="contenido">
+            <section id="reserva">
+                <h2>Solicitud de reserva</h2>
+                <p>Rellena el formulario y te contestaremos en menos de 24 horas.</p>
+
+                <!-- El formulario no se envia a ningun servidor, es solo de prueba -->
+                <form action="#" method="get" id="formReserva">
+
+                    <fieldset>
+                        <legend>Datos personales</legend>
+
+                        <label for="nombre">Nombre y apellidos:</label>
+                        <input type="text" id="nombre" name="nombre" required>
+
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <label for="telefono">Teléfono:</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="600 000 000">
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Datos de la reserva</legend>
+
+                        <label for="entrada">Fecha de entrada:</label>
+                        <input type="date" id="entrada" name="entrada" required>
+
+                        <label for="salida">Fecha de salida:</label>
+                        <input type="date" id="salida" name="salida" required>
+
+                        <label for="habitacion">Tipo de habitación:</label>
+                        <select id="habitacion" name="habitacion">
+                            <option value="individual">Individual</option>
+                            <option value="doble" selected>Doble</option>
+                            <option value="suite">Suite</option>
+                        </select>
+
+                        <label for="personas">Número de personas:</label>
+                        <input type="number" id="personas" name="personas" min="1" max="4" value="2">
+
+                        <p>Régimen:</p>
+                        <label><input type="radio" name="regimen" value="desayuno" checked> Solo desayuno</label>
+                        <label><input type="radio" name="regimen" value="media"> Media pensión</label>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Comentarios</legend>
+                        <label for="mensaje">¿Algo que debamos saber?</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Ej: llegaremos tarde, viajamos con un perro..."></textarea>
+                    </fieldset>
+
+                    <label><input type="checkbox" name="acepto" required>
+                        Acepto la política de privacidad</label>
+
+                    <button type="submit">Enviar reserva</button>
+                    <button type="reset">Borrar</button>
+                </form>
+            </section>
+        </div>
+
+        <aside>
+            <h2>Dónde estamos</h2>
+            <p>Paseo de la Brisa, 12<br>11500 El Puerto de Santa María (Cádiz)</p>
+            <p>A 15 minutos de Jerez y a 25 minutos de Cádiz.</p>
+            <hr>
+            <h3>Contacto directo</h3>
+            <ul>
+                <li>Teléfono: 956 000 000</li>
+                <li>Email: info@hotelbrisadelsur.es</li>
+            </ul>
+            <hr>
+            <h3>Cancelaciones</h3>
+            <p>Cancelación gratis hasta 48 horas antes de la llegada.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hotel Brisa del Sur - Paseo de la Brisa, 12, El Puerto de Santa María (Cádiz)</p>
+        <p>Teléfono: 956 000 000 | Email: info@hotelbrisadelsur.es</p>
+        <p><small>Proyecto de Lenguajes de Marcas - 1º ASIR</small></p>
+    </footer>
+
+</body>
+</html>

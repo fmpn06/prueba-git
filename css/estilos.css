@@ -1,0 +1,272 @@
+/* Hoja de estilos del Hotel Brisa del Sur */
+
+/* ---- General ---- */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #f4f1ea;
+    color: #333333;
+}
+
+h2 {
+    color: #14406e;
+}
+
+a {
+    color: #1d6fb8;
+}
+
+/* ---- Cabecera ---- */
+header {
+    background-color: #14406e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 10px 0 5px 0;
+}
+
+header p {
+    margin: 0;
+    color: #f5c542;
+}
+
+/* ---- Menu ---- */
+nav {
+    background-color: #1d6fb8;
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    display: block;
+}
+
+nav a:hover {
+    background-color: #f5c542;
+    color: #14406e;
+}
+
+/* para marcar la pagina en la que estas */
+nav a.activo {
+    border-bottom: 3px solid #f5c542;
+}
+
+/* ---- Contenido principal ---- */
+/* Uso flex para poner el aside a la derecha */
+main {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 0 15px;
+    display: flex;
+    gap: 20px;
+}
+
+.contenido {
+    flex: 3;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+article {
+    background-color: #e8f3fb;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #1d6fb8;
+}
+
+aside {
+    flex: 1;
+    background-color: #fff4d6;
+    padding: 20px;
+    border-radius: 8px;
+    align-self: flex-start;
+}
+
+aside .oferta {
+    background-color: #f5c542;
+    padding: 8px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* ---- Imagenes ---- */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+figure {
+    margin: 10px 0;
+}
+
+figcaption {
+    font-style: italic;
+    color: #666666;
+    font-size: 14px;
+}
+
+/* ---- Tablas ---- */
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+th {
+    background-color: #14406e;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #aaaaaa;
+    padding: 10px;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f0f0f0;
+}
+
+/* ---- Formularios ---- */
+fieldset {
+    border: 1px solid #1d6fb8;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+legend {
+    font-weight: bold;
+    color: #14406e;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, select, textarea {
+    padding: 6px;
+    width: 95%;
+    margin-top: 4px;
+}
+
+/* los radio y checkbox no tienen que ocupar todo el ancho */
+input[type="radio"], input[type="checkbox"] {
+    width: auto;
+}
+
+button {
+    background-color: #14406e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d6fb8;
+}
+
+button[type="reset"] {
+    background-color: #888888;
+}
+
+#resultado {
+    font-size: 20px;
+    font-weight: bold;
+    color: #14406e;
+}
+
+/* ---- Galeria ---- */
+.fotos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.fotos img {
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.fotos img:hover {
+    opacity: 0.8;
+}
+
+/* visor de fotos (oculto hasta que pinchas) */
+#visor {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    text-align: center;
+}
+
+#visor img {
+    max-width: 80%;
+    max-height: 80%;
+    margin-top: 5%;
+}
+
+#cerrar {
+    color: white;
+    font-size: 30px;
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    cursor: pointer;
+}
+
+/* ---- Pie de pagina ---- */
+footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* ---- Para moviles ---- */
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+    }
+
+    .fotos {
+        grid-template-columns: 1fr 1fr;
+    }
+}

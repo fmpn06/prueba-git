@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tipos de habitaciones y precios del Hotel Brisa del Sur">
+    <title>Hotel Brisa del Sur - Habitaciones</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <img src="img/logo.png" alt="Logo del Hotel Brisa del Sur" width="100">
+        <h1>Hotel Brisa del Sur</h1>
+        <p>Tu hotel a 5 minutos de la playa</p>
+    </header>
+
+    <nav aria-label="Navegación principal">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="habitaciones.html" class="activo">Habitaciones</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="contacto.html">Reservas y contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="contenido">
+
+            <section>
+                <h2>Nuestras habitaciones</h2>
+                <p>Todas las habitaciones tienen baño privado, aire acondicionado,
+                   televisión y wifi gratis.</p>
+            </section>
+
+            <!-- Cada habitacion es un article porque tiene sentido por si sola -->
+            <article class="habitacion">
+                <h2>Habitación individual</h2>
+                <figure>
+                    <img src="img/habitacion-individual.jpg" alt="Habitación individual con una cama" width="300">
+                    <figcaption>Habitación individual (1 persona)</figcaption>
+                </figure>
+                <p>Perfecta si viajas solo o por trabajo. Tiene una cama de 105 cm y escritorio.</p>
+            </article>
+
+            <article class="habitacion">
+                <h2>Habitación doble</h2>
+                <figure>
+                    <img src="img/habitacion-doble.jpg" alt="Habitación doble con dos camas juntas" width="300">
+                    <figcaption>Habitación doble (2 personas)</figcaption>
+                </figure>
+                <p>Con cama de matrimonio o dos camas separadas. Algunas tienen balcón.</p>
+            </article>
+
+            <article class="habitacion">
+                <h2>Suite</h2>
+                <figure>
+                    <img src="img/suite.jpg" alt="Suite con salón, sofá y balcón" width="300">
+                    <figcaption>Suite (hasta 4 personas)</figcaption>
+                </figure>
+                <p>Nuestra habitación más grande, con salón, sofá cama y balcón con terraza.</p>
+            </article>
+
+            <section id="precios">
+                <h2>Precios por noche</h2>
+                <table>
+                    <caption>Precios 2026 (IVA incluido)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Habitación</th>
+                            <th scope="col">Temporada baja</th>
+                            <th scope="col">Temporada alta</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Individual</td><td>55 €</td><td>80 €</td></tr>
+                        <tr><td>Doble</td><td>75 €</td><td>110 €</td></tr>
+                        <tr><td>Suite</td><td>130 €</td><td>190 €</td></tr>
+                    </tbody>
+                </table>
+                <p><small>Temporada alta: del 15 de junio al 15 de septiembre y Semana Santa.</small></p>
+            </section>
+
+            <!-- Calculadora hecha con JavaScript -->
+            <section id="calculadora">
+                <h2>Calcula el precio de tu estancia</h2>
+                <label for="tipo">Tipo de habitación:</label>
+                <select id="tipo">
+                    <option value="individual">Individual</option>
+                    <option value="doble">Doble</option>
+                    <option value="suite">Suite</option>
+                </select>
+
+                <label for="temporada">Temporada:</label>
+                <select id="temporada">
+                    <option value="baja">Baja</option>
+                    <option value="alta">Alta</option>
+                </select>
+
+                <label for="noches">Número de noches:</label>
+                <input type="number" id="noches" min="1" max="30" value="1">
+
+                <button type="button" id="btnCalcular">Calcular</button>
+                <p id="resultado"></p>
+            </section>
+
+        </div>
+
+        <aside>
+            <h2>¿Sabías que...?</h2>
+            <p>Si reservas más de 7 noches te regalamos una cena en nuestro restaurante.</p>
+            <hr>
+            <h3>Incluido en el precio</h3>
+            <ul>
+                <li>Desayuno</li>
+                <li>Wifi</li>
+                <li>Piscina</li>
+            </ul>
+            <p><a href="contacto.html">¡Reserva ya!</a></p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hotel Brisa del Sur - Paseo de la Brisa, 12, El Puerto de Santa María (Cádiz)</p>
+        <p>Teléfono: 956 000 000 | Email: info@hotelbrisadelsur.es</p>
+        <p><small>Proyecto de Lenguajes de Marcas - 1º ASIR</small></p>
+    </footer>
+
+</body>
+</html>

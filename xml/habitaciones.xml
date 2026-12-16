@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Datos de las habitaciones del hotel guardados en XML -->
+<hotel nombre="Hotel Brisa del Sur" estrellas="3">
+    <direccion>
+        <calle>Paseo de la Brisa, 12</calle>
+        <cp>11500</cp>
+        <ciudad>El Puerto de Santa María</ciudad>
+        <provincia>Cádiz</provincia>
+    </direccion>
+    <habitaciones>
+        <habitacion tipo="individual">
+            <capacidad>1</capacidad>
+            <precio temporada="baja" moneda="EUR">55</precio>
+            <precio temporada="alta" moneda="EUR">80</precio>
+            <servicios>
+                <servicio>Wifi</servicio>
+                <servicio>Aire acondicionado</servicio>
+                <servicio>Escritorio</servicio>
+            </servicios>
+        </habitacion>
+        <habitacion tipo="doble">
+            <capacidad>2</capacidad>
+            <precio temporada="baja" moneda="EUR">75</precio>
+            <precio temporada="alta" moneda="EUR">110</precio>
+            <servicios>
+                <servicio>Wifi</servicio>
+                <servicio>Aire acondicionado</servicio>
+                <servicio>Balcón</servicio>
+            </servicios>
+        </habitacion>
+        <habitacion tipo="suite">
+            <capacidad>4</capacidad>
+            <precio temporada="baja" moneda="EUR">130</precio>
+            <precio temporada="alta" moneda="EUR">190</precio>
+            <servicios>
+                <servicio>Wifi</servicio>
+                <servicio>Aire acondicionado</servicio>
+                <servicio>Salón con sofá cama</servicio>
+                <servicio>Vistas al mar</servicio>
+            </servicios>
+        </habitacion>
+    </habitaciones>
+</hotel>
